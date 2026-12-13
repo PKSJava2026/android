@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand & Accent -->
+    <color name="accent">#4EAAFF</color>
+    <color name="accent_hover">#3A9AF5</color>
+    <color name="accent_pressed">#2B8BE8</color>
+    <color name="accent_tint">#DCEEFF</color>
+    <color name="accent_text">#0B2A4A</color>
+
+    <!-- Text -->
+    <color name="text_primary">#1C2430</color>
+    <color name="text_muted">#5F6B7A</color>
+    <color name="text_link">#1A73D1</color>
+
+    <!-- Surfaces & Backgrounds -->
+    <color name="bg_white">#FFFFFF</color>
+    <color name="surface">#F5F7FA</color>
+    <color name="surface_subtle">#FAFBFD</color>
+    <color name="field_bg">#E9EEF4</color>
+    <color name="field_hover">#DDE4EC</color>
+    <color name="divider">#E2E8F0</color>
+
+    <!-- Danger -->
+    <color name="danger">#B3261E</color>
+    <color name="danger_tint">#FDECEA</color>
+    <color name="danger_hover">#FAD7D3</color>
+
+    <!-- Status Badges -->
+    <color name="badge_new_bg">#DCEEFF</color>
+    <color name="badge_new_text">#0B2A4A</color>
+
+    <color name="badge_contracted_bg">#EDE9FE</color>
+    <color name="badge_contracted_text">#5B21B6</color>
+
+    <color name="badge_in_transit_bg">#FEF3C7</color>
+    <color name="badge_in_transit_text">#92400E</color>
+
+    <color name="badge_delivered_bg">#DCFCE7</color>
+    <color name="badge_delivered_text">#166534</color>
+
+    <color name="badge_completed_bg">#E0F2FE</color>
+    <color name="badge_completed_text">#0369A1</color>
+
+    <color name="badge_cancelled_bg">#FDECEA</color>
+    <color name="badge_cancelled_text">#B3261E</color>
+
+    <color name="badge_terminated_bg">#E9EEF4</color>
+    <color name="badge_terminated_text">#5F6B7A</color>
+
+    <!-- Star rating -->
+    <color name="star_filled">#F59E0B</color>
+    <color name="star_empty">#CBD3DC</color>
+</resources>
